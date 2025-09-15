@@ -2,12 +2,12 @@ import React from 'react';
 import { FaRegStar } from 'react-icons/fa';
 import { useLoaderData, useParams } from 'react-router';
 import { addToStoredDB } from '../../utitlity/addToDb';
-import Swal from 'sweetalert2';
-import withReactContent from 'sweetalert2-react-content';
+// import Swal from 'sweetalert2';
+// import withReactContent from 'sweetalert2-react-content';
 import { ToastContainer, toast } from 'react-toastify';
 
 
-const MySwal = withReactContent(Swal)
+// const MySwal = withReactContent(Swal)
 
 
 const BookDetails = () => {
@@ -28,16 +28,16 @@ const BookDetails = () => {
         addToStoredDB(id);
 
         // sweetalert : 
-        MySwal.fire({
-            position: "top-end",
-            icon: "success",
-            title: "Your work has been saved",
-            showConfirmButton: false,
-            timer: 1500
-        });
+        // MySwal.fire({
+        //     position: "top-end",
+        //     icon: "success",
+        //     title: "Your work has been saved",
+        //     showConfirmButton: false,
+        //     timer: 1500
+        // });
 
         // react tostify 
-        toast("Wow so easy!");
+        toast("Book added to your wishlist!");
 
     }
 
